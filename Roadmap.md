@@ -13,3 +13,5 @@ First stable version with all the functionalities from the v0.3alpha thoroughly 
 ## 3. v1.0 milestone
 
 This version should be a huge step forward concerning usability - it is planned that arrangeit v1.0 would be compatible with all the major window managers (including tile window managers) and operating systems. arrangeit will operate the same way as in the previous versions, but with the options of saving and loading data in the formats compatible with all the major tile window managers.
+
+Graphic design should be polished.
